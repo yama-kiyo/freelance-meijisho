@@ -1,0 +1,42 @@
+{
+  "date": "2026/4/1",
+  "commissioner": {
+    "company": "株式会社サンプル",
+    "name": "山田太郎",
+    "address": "",
+    "phone": "",
+    "email": ""
+  },
+  "contractor": {
+    "name": "佐藤花子",
+    "pen_name": "",
+    "credit": "",
+    "address": "",
+    "phone": "",
+    "email": "",
+    "invoice_number": ""
+  },
+  "project": {
+    "title": "サンプルプロジェクト",
+    "original_author": "",
+    "commission_type": "script",
+    "description": "上記作品にかかる脚本（情報成果物）の作成及び提供。",
+    "unit_price": 3000,
+    "unit_label": "枚",
+    "estimated_quantity": "1枚～40枚（１話当たり）",
+    "lump_sum": null,
+    "delivery_deadline": "協議の上決定",
+    "delivery_destination": "株式会社サンプル",
+    "delivery_method": "電子データ",
+    "acceptance_days": 10,
+    "inspection_days": 14,
+    "payment_deadline": "納品受領日から60日以内の月末日",
+    "payment_method": "指定口座への送金（送金手数料は委託者負担）"
+  },
+  "clauses": {
+    "ip_rights": "default",
+    "confidentiality": "default",
+    "anti_organized_crime": "default"
+  },
+  "notes": []
+}
